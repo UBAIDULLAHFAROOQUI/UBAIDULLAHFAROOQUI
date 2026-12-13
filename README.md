@@ -1,4 +1,4 @@
-## Hi, I'm Ubaid Ullah Farooqui 👋
+## Hi, I'm Ubaid Ullah Farooqui 
 
 **AI Developer** and final-year **Data Science** student at Ziauddin University, Karachi.
 I build practical AI systems: LLM-powered APIs, multi-agent tools and recommender systems, with a focus on clean backends, fallbacks and tests.
