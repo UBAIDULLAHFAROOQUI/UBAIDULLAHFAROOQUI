@@ -12,6 +12,7 @@ I build practical AI systems: LLM-powered APIs, multi-agent tools and recommende
 | Project | What it does | Stack |
 |---|---|---|
 | [**InsightForge**](https://github.com/UBAIDULLAHFAROOQUI/insightforge) | Multi-agent data analyst: ask questions about a CSV/Excel file and get verified answers. 552 tests, 94.9% coverage *(team project)* | Google ADK, Python, Docker, GitHub Actions |
+| [**SastaBasket**](https://sastabasket.vercel.app/) *(live site, private code)* | Compares daily grocery prices at 5 Karachi supermarkets, for one item or a whole basket, in English and Urdu. An AI helper turns a typed or spoken list, a meal or a budget into a basket and recommends a store | React, FastAPI, PostgreSQL, Groq LLM, BeautifulSoup, GitHub Actions, Vercel |
 | [**Hoku Doctor Recommender**](https://github.com/UBAIDULLAHFAROOQUI/hoku-doctor-recommender) | Maps patient symptoms to the right specialist and care type, with urgency scoring | FastAPI, Groq LLM, PostgreSQL, pytest |
 | [**RRVDXB AI Recommender**](https://github.com/UBAIDULLAHFAROOQUI/rrvdxb-ai-recommender) | Personalized, trending and "bought together" product recommendations for e-commerce | FastAPI, PostgreSQL, collaborative filtering, TF-IDF |
 | [**Cellne Service Recommender**](https://github.com/UBAIDULLAHFAROOQUI/Ubaid_ServiceRecommender) | Bilingual (EN/FR) salon AI: service recommender, price estimator, sentiment classifier | FastAPI, Groq (Llama 3.3), Firestore |
